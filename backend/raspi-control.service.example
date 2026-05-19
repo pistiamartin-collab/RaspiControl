@@ -1,0 +1,15 @@
+[Unit]
+Description=RaspiControl Flask Backend
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/RaspiControl/backend
+ExecStart=/home/pi/RaspiControl/backend/venv/bin/python /home/pi/RaspiControl/backend/app.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

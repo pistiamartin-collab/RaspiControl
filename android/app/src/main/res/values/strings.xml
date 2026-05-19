@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RaspiControl</string>
+    <string name="relay1">Relay 1</string>
+    <string name="relay2">Relay 2</string>
+    <string name="relay3">Relay 3</string>
+    <string name="relay4">Relay 4</string>
+    <string name="sensor_status">Sensor</string>
+    <string name="settings">Configuración</string>
+    <string name="server_url">URL del Servidor</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="connected">Conectado</string>
+    <string name="disconnected">Desconectado</string>
+    <string name="error_connection">Error de conexión</string>
+</resources>

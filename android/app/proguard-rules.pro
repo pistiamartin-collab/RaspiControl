@@ -1,0 +1,2 @@
+-keep class com.raspicontrol.** { *; }
+-keepclassmembers class com.raspicontrol.** { *; }

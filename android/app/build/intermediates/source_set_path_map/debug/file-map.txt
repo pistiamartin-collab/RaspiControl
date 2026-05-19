@@ -1,0 +1,64 @@
+com.raspicontrol.app-jetified-startup-runtime-1.1.1-0 /home/martin/.gradle/caches/transforms-3/05eb711f6e87196b25187e12e779ee89/transformed/jetified-startup-runtime-1.1.1/res
+com.raspicontrol.app-jetified-material3-1.0.0-1 /home/martin/.gradle/caches/transforms-3/078bdd492dea8be273f3399a59339f94/transformed/jetified-material3-1.0.0/res
+com.raspicontrol.app-jetified-savedstate-ktx-1.2.0-2 /home/martin/.gradle/caches/transforms-3/088322bbbe778b0e7701456494e4475c/transformed/jetified-savedstate-ktx-1.2.0/res
+com.raspicontrol.app-drawerlayout-1.1.1-3 /home/martin/.gradle/caches/transforms-3/0f589319a13c025c23e293b1f84e00c2/transformed/drawerlayout-1.1.1/res
+com.raspicontrol.app-jetified-ui-tooling-data-1.3.0-4 /home/martin/.gradle/caches/transforms-3/1038b4a3521c10c79a9723d69b961ee2/transformed/jetified-ui-tooling-data-1.3.0/res
+com.raspicontrol.app-jetified-runtime-1.3.0-5 /home/martin/.gradle/caches/transforms-3/1e38129f520e398d4db7743899301b81/transformed/jetified-runtime-1.3.0/res
+com.raspicontrol.app-jetified-emoji2-views-helper-1.2.0-6 /home/martin/.gradle/caches/transforms-3/232731310995bb5d759cc0af4c8e2f87/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.raspicontrol.app-lifecycle-viewmodel-2.5.1-7 /home/martin/.gradle/caches/transforms-3/2987ff048eee535f0593fcdb9cf961b8/transformed/lifecycle-viewmodel-2.5.1/res
+com.raspicontrol.app-jetified-activity-compose-1.6.1-8 /home/martin/.gradle/caches/transforms-3/2dfbacb47fff621337952ff6f39f757a/transformed/jetified-activity-compose-1.6.1/res
+com.raspicontrol.app-constraintlayout-2.0.1-9 /home/martin/.gradle/caches/transforms-3/30258b4db6e2e4a2fa9f1d88ac3c15de/transformed/constraintlayout-2.0.1/res
+com.raspicontrol.app-jetified-animation-1.3.0-10 /home/martin/.gradle/caches/transforms-3/30ae4119541e93220d16a9fef2e2ad01/transformed/jetified-animation-1.3.0/res
+com.raspicontrol.app-jetified-ui-text-1.3.0-11 /home/martin/.gradle/caches/transforms-3/3538b575c52948a51c7a183343bb7bda/transformed/jetified-ui-text-1.3.0/res
+com.raspicontrol.app-jetified-profileinstaller-1.2.0-12 /home/martin/.gradle/caches/transforms-3/3a474a7b583a33f17008fedd1c410f51/transformed/jetified-profileinstaller-1.2.0/res
+com.raspicontrol.app-lifecycle-runtime-2.5.1-13 /home/martin/.gradle/caches/transforms-3/497ec9afe86c2e341a2042d9f3c164a3/transformed/lifecycle-runtime-2.5.1/res
+com.raspicontrol.app-jetified-lifecycle-process-2.4.1-14 /home/martin/.gradle/caches/transforms-3/5af0a249cfa557d4be5295ccfc209e75/transformed/jetified-lifecycle-process-2.4.1/res
+com.raspicontrol.app-jetified-animation-core-1.3.0-15 /home/martin/.gradle/caches/transforms-3/5bb3f1f16459a12664feacf44ca57ef9/transformed/jetified-animation-core-1.3.0/res
+com.raspicontrol.app-jetified-lifecycle-runtime-ktx-2.5.1-16 /home/martin/.gradle/caches/transforms-3/5dd14c34e73f5a8a5c74b5fc9f383d8c/transformed/jetified-lifecycle-runtime-ktx-2.5.1/res
+com.raspicontrol.app-coordinatorlayout-1.1.0-17 /home/martin/.gradle/caches/transforms-3/5f37cbdf32c6d205fea6859176801e67/transformed/coordinatorlayout-1.1.0/res
+com.raspicontrol.app-jetified-navigation-compose-2.5.2-18 /home/martin/.gradle/caches/transforms-3/61c7a1636ec20cf1b4006f0dc0ce16c1/transformed/jetified-navigation-compose-2.5.2/res
+com.raspicontrol.app-jetified-activity-1.6.1-19 /home/martin/.gradle/caches/transforms-3/61d64927d9422b8cbd49fbd451845f8d/transformed/jetified-activity-1.6.1/res
+com.raspicontrol.app-jetified-viewpager2-1.0.0-20 /home/martin/.gradle/caches/transforms-3/639e834e2609df369ccb3816da354caf/transformed/jetified-viewpager2-1.0.0/res
+com.raspicontrol.app-core-1.9.0-21 /home/martin/.gradle/caches/transforms-3/6853ceae71f059aec30fbfe512242a3e/transformed/core-1.9.0/res
+com.raspicontrol.app-material-1.8.0-22 /home/martin/.gradle/caches/transforms-3/6f61d8f4d5e29ae1597a5c0684e10e60/transformed/material-1.8.0/res
+com.raspicontrol.app-navigation-runtime-ktx-2.5.2-23 /home/martin/.gradle/caches/transforms-3/7dcb35ae7ffd73fb96d29bf0bdb12725/transformed/navigation-runtime-ktx-2.5.2/res
+com.raspicontrol.app-fragment-1.3.6-24 /home/martin/.gradle/caches/transforms-3/80ac7fa052da8222e31606dd67c3ec36/transformed/fragment-1.3.6/res
+com.raspicontrol.app-jetified-ui-tooling-preview-1.3.0-25 /home/martin/.gradle/caches/transforms-3/89e82f9adc75bb9fd5f142986265634f/transformed/jetified-ui-tooling-preview-1.3.0/res
+com.raspicontrol.app-jetified-activity-ktx-1.6.1-26 /home/martin/.gradle/caches/transforms-3/8d80955e8e11a13d7c8530c5821f97cf/transformed/jetified-activity-ktx-1.6.1/res
+com.raspicontrol.app-jetified-ui-test-manifest-1.3.0-27 /home/martin/.gradle/caches/transforms-3/90c41f5bda062d593e1a605dd4580f91/transformed/jetified-ui-test-manifest-1.3.0/res
+com.raspicontrol.app-jetified-appcompat-resources-1.6.1-28 /home/martin/.gradle/caches/transforms-3/91009090506ff049c52de9547b230883/transformed/jetified-appcompat-resources-1.6.1/res
+com.raspicontrol.app-jetified-ui-util-1.3.0-29 /home/martin/.gradle/caches/transforms-3/97a2915e97106f93ef2a1a824ea79c04/transformed/jetified-ui-util-1.3.0/res
+com.raspicontrol.app-navigation-common-2.5.2-30 /home/martin/.gradle/caches/transforms-3/9dbd6f06b194893386a59b461c0104f3/transformed/navigation-common-2.5.2/res
+com.raspicontrol.app-recyclerview-1.1.0-31 /home/martin/.gradle/caches/transforms-3/9ee9f7ae913af9b81973bb4e771e920d/transformed/recyclerview-1.1.0/res
+com.raspicontrol.app-jetified-material-1.3.0-32 /home/martin/.gradle/caches/transforms-3/a21d29a67272595cdddace2d0449bf13/transformed/jetified-material-1.3.0/res
+com.raspicontrol.app-jetified-lifecycle-viewmodel-savedstate-2.5.1-33 /home/martin/.gradle/caches/transforms-3/a63ef813d8c107f46b13fa851091d309/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/res
+com.raspicontrol.app-jetified-ui-unit-1.3.0-34 /home/martin/.gradle/caches/transforms-3/ae1b714caf3712ea1f55de859656f4d7/transformed/jetified-ui-unit-1.3.0/res
+com.raspicontrol.app-jetified-foundation-1.2.0-35 /home/martin/.gradle/caches/transforms-3/af596b3d63267feb66a019dd5567935f/transformed/jetified-foundation-1.2.0/res
+com.raspicontrol.app-jetified-ui-1.3.0-36 /home/martin/.gradle/caches/transforms-3/bab0ae455c315b0974b91bf80c7205ac/transformed/jetified-ui-1.3.0/res
+com.raspicontrol.app-appcompat-1.6.1-37 /home/martin/.gradle/caches/transforms-3/bfacdcd1afb53228d9149bfd90770c43/transformed/appcompat-1.6.1/res
+com.raspicontrol.app-navigation-runtime-2.5.2-38 /home/martin/.gradle/caches/transforms-3/c21654480d21d5df5484f5dc69d55e22/transformed/navigation-runtime-2.5.2/res
+com.raspicontrol.app-navigation-common-ktx-2.5.2-39 /home/martin/.gradle/caches/transforms-3/c47893f17755a85b2c75cc1775d6a2bd/transformed/navigation-common-ktx-2.5.2/res
+com.raspicontrol.app-transition-1.2.0-40 /home/martin/.gradle/caches/transforms-3/c4b2e9cf62200227463728d08032b709/transformed/transition-1.2.0/res
+com.raspicontrol.app-jetified-ui-tooling-1.3.0-41 /home/martin/.gradle/caches/transforms-3/c7f01b5169f4efe81c2c91fceb2346e7/transformed/jetified-ui-tooling-1.3.0/res
+com.raspicontrol.app-jetified-runtime-saveable-1.3.0-42 /home/martin/.gradle/caches/transforms-3/cac5ad38c508505ccebd6e1fcc45bae1/transformed/jetified-runtime-saveable-1.3.0/res
+com.raspicontrol.app-jetified-material-ripple-1.3.0-43 /home/martin/.gradle/caches/transforms-3/cb611075266c9d08f7d3872887330c05/transformed/jetified-material-ripple-1.3.0/res
+com.raspicontrol.app-cardview-1.0.0-44 /home/martin/.gradle/caches/transforms-3/ce2fd9f24948f8922d1fea6b171637e4/transformed/cardview-1.0.0/res
+com.raspicontrol.app-lifecycle-livedata-core-2.5.1-45 /home/martin/.gradle/caches/transforms-3/cff17f5a4390424e080364c1f7d99f84/transformed/lifecycle-livedata-core-2.5.1/res
+com.raspicontrol.app-jetified-lifecycle-viewmodel-compose-2.5.1-46 /home/martin/.gradle/caches/transforms-3/d6355ca68fb9c04be7628fe9ac81dae5/transformed/jetified-lifecycle-viewmodel-compose-2.5.1/res
+com.raspicontrol.app-jetified-ui-geometry-1.3.0-47 /home/martin/.gradle/caches/transforms-3/ddbbeb7f346fe3fa498d5d868a48ed6d/transformed/jetified-ui-geometry-1.3.0/res
+com.raspicontrol.app-jetified-emoji2-1.2.0-48 /home/martin/.gradle/caches/transforms-3/de22ab39b09ee0bdc9eb240fa6c660b1/transformed/jetified-emoji2-1.2.0/res
+com.raspicontrol.app-jetified-material-icons-core-1.3.0-49 /home/martin/.gradle/caches/transforms-3/deb095f5176b7cf7fe7305cf59525bee/transformed/jetified-material-icons-core-1.3.0/res
+com.raspicontrol.app-jetified-core-ktx-1.9.0-50 /home/martin/.gradle/caches/transforms-3/e1dab73c769e0eeb929534f08f918ef6/transformed/jetified-core-ktx-1.9.0/res
+com.raspicontrol.app-jetified-lifecycle-viewmodel-ktx-2.5.1-51 /home/martin/.gradle/caches/transforms-3/e24dfa06db01ac99516e0ccdc01920bb/transformed/jetified-lifecycle-viewmodel-ktx-2.5.1/res
+com.raspicontrol.app-jetified-foundation-layout-1.2.0-52 /home/martin/.gradle/caches/transforms-3/eb960b9e26b8ad8aecb85ebec3802724/transformed/jetified-foundation-layout-1.2.0/res
+com.raspicontrol.app-jetified-ui-graphics-1.3.0-53 /home/martin/.gradle/caches/transforms-3/ec8fb224622c0f9b9ccb4b08b64db208/transformed/jetified-ui-graphics-1.3.0/res
+com.raspicontrol.app-jetified-customview-poolingcontainer-1.0.0-54 /home/martin/.gradle/caches/transforms-3/f5d1b36c54ba39d6104c333222ce3ae4/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.raspicontrol.app-jetified-savedstate-1.2.0-55 /home/martin/.gradle/caches/transforms-3/f5e4814fe80e273a218d89b95c2d7535/transformed/jetified-savedstate-1.2.0/res
+com.raspicontrol.app-jetified-annotation-experimental-1.3.0-56 /home/martin/.gradle/caches/transforms-3/fe57f262df9cfc5186dee45e301c473a/transformed/jetified-annotation-experimental-1.3.0/res
+com.raspicontrol.app-resValues-57 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/build/generated/res/resValues/debug
+com.raspicontrol.app-rs-58 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/build/generated/res/rs/debug
+com.raspicontrol.app-mergeDebugResources-59 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.raspicontrol.app-mergeDebugResources-60 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.raspicontrol.app-merged_res-61 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/build/intermediates/merged_res/debug
+com.raspicontrol.app-debug-62 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/src/debug/res
+com.raspicontrol.app-main-63 /run/media/martin/Disco de Datos/Linux/Proyectos/RaspiControl/android/app/src/main/res
