@@ -74,12 +74,19 @@ Copia la URL generada y úsala en la app desde cualquier lugar.
 ## 📍 Pines GPIO Utilizados
 
 | Componente | GPIO | Uso     |
-|-----------|------|---------|
-| Relay 1   | 17   | Salida  |
-| Relay 2   | 27   | Salida  |
-| Relay 3   | 22   | Salida  |
-| Relay 4   | 23   | Salida  |
-| Sensor    | 24   | Entrada |
+Relay 1 → GPIO 17
+Relay 2 → GPIO 27
+Relay 3 → GPIO 22
+Relay 4 → GPIO 23
+Relay 5 → GPIO 18
+Relay 6 → GPIO 15 poner pulldown 10K
+Relay 7 → GPIO 4
+Relay 8 → GPIO 14 poner pulldown 10K
+IN1 → GPIO 25 poner pulldown 10K
+IN2 → GPIO 10 poner pulldown 10K
+IN3 → GPIO 9 poner pulldown 10K
+IN4 → GPIO 24 poner pulldown 10K
+
 
 ## 🔌 Cableado
 
